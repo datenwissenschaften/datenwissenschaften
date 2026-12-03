@@ -1,5 +1,7 @@
 # Dr. Franke Datenwissenschaften
 
+![A small city run by agents at night: a studio, a gate with a green light, a workshop where two robots review code, an A/B lab, a library with a question-mark lantern, and a data lake, watched over by one human with a lantern](assets/banner.webp)
+
 Data science and AI consulting: AI agents, data platforms on Spark, Airflow and Databricks, and MLOps, for engineering and data teams that want systems their own people can run. The best system is the smallest one that solves the problem.
 
 Run by [Dr.-Ing. Martin Franke](https://www.datenwissenschaften.com/en/about?utm_source=github&utm_medium=profile&utm_campaign=portfolio&utm_content=profile-about), data scientist and AI engineer with 15+ years in machine learning, experimentation and large-scale data systems.
