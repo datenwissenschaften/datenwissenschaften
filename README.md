@@ -2,6 +2,8 @@
 
 Data science and AI consulting: AI agents, data platforms on Spark, Airflow and Databricks, and MLOps, for engineering and data teams that want systems their own people can run. The best system is the smallest one that solves the problem.
 
+Run by [Dr.-Ing. Martin Franke](https://www.datenwissenschaften.com/en/about?utm_source=github&utm_medium=profile&utm_campaign=portfolio&utm_content=profile-about), data scientist and AI engineer with 15+ years in machine learning, experimentation and large-scale data systems.
+
 ## AI agents running a product
 
 [RetroSpeedLab](https://www.retrospeedlab.com) is the live proof: a game studio run by AI agents. Agents wrote its 24 original 8-bit games, an AI speedruns them live on Twitch, and automated developers fix, review and merge the code while a human decides from Discord. The whole product, from the console to the data platform, is one public monorepo: [retro-speedlab-suite](https://github.com/datenwissenschaften/retro-speedlab-suite).
