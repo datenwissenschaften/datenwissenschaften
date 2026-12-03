@@ -1,41 +1,26 @@
-# Dr. Martin Franke
+# Dr. Franke Datenwissenschaften
 
-**Senior AI Engineer · Machine Learning Engineer · Lead Data Scientist**
+Data science and AI consulting: AI agents, data platforms on Spark, Airflow and Databricks, and MLOps, for engineering and data teams that want systems their own people can run. The best system is the smallest one that solves the problem.
 
-Dr.-Ing. in Computer Science with 15+ years of experience across applied machine learning, AI, experimentation, and large-scale data systems.
+## AI agents running a product
 
-I build production-oriented ML and analytics systems from research and prototyping through architecture, implementation, validation, deployment, and governance. My current technical focus is **agentic AI systems (Claude agents built with Claude Code and the Agent SDK, with evaluation and observability), search and reinforcement learning, and production data and ML systems**.
+[RetroSpeedLab](https://www.retrospeedlab.com) is the live proof: a game studio run by AI agents. Agents wrote its 24 original 8-bit games, an AI speedruns them live on Twitch, and automated developers fix, review and merge the code while a human decides from Discord. The whole product, from the console to the data platform, is one public monorepo: [retro-speedlab-suite](https://github.com/datenwissenschaften/retro-speedlab-suite).
 
-## Selected projects
+Each repository below is a part of that studio, built so other teams can use it.
 
-| Project | Focus |
-|---|---|
-| [RetroSpeedLab](https://github.com/RetroSpeedLab) | An AI that designs its own 8-bit games and speedruns them live on Twitch; its search, games, website and data platform live in their own organization, [github.com/RetroSpeedLab](https://github.com/RetroSpeedLab) |
-| [agentic-data-analyst](https://github.com/datenwissenschaften/agentic-data-analyst) | Chat with a speedrun database: Claude writes read-only DuckDB SQL, a reviewer agent checks it, and a Chainlit UI shows answers with tables and charts; deterministic SQL guardrails and cost budgets |
-| [spark-data-quality](https://github.com/datenwissenschaften/spark-data-quality) | Typed, Spark-native data-quality validation and profiling with shared aggregation planning |
-| [experimentation-toolkit](https://github.com/datenwissenschaften/experimentation-toolkit) | A/B testing, statistical inference, SRM diagnostics, power analysis, and multiple-testing correction |
-| [spark-asammdf](https://github.com/datenwissenschaften/spark-asammdf) | Apache Spark DataSource V2 connector for distributed analysis of ASAM MDF4 measurement data |
+| Repository                                                                                | What it does                                                                                                   | Business value                                           | In RetroSpeedLab                                                  |
+| ----------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------- | ----------------------------------------------------------------- |
+| [retro-speedlab-suite](https://github.com/datenwissenschaften/retro-speedlab-suite)       | Games, speedrun AI, website, stream, data platform and the automated developers                                | A whole product run by agents, open to inspect           | The product                                                       |
+| [kanso](https://github.com/datenwissenschaften/kanso)                                     | Engineering standards for coding agents; kanso-runner works a plan one pull request per step                   | Agent changes that stay small, tested and reviewable     | Every agent works under it; kanso-runner came from its maintainer |
+| [repo-steward](https://github.com/datenwissenschaften/repo-steward)                       | The AI maintainer harness: Discord inbox, Claude and Codex cross-review, merges gated by CI                    | A repository that maintains itself while a human decides | Its automated developers, being extracted into it                 |
+| [experimentation-toolkit](https://github.com/datenwissenschaften/experimentation-toolkit) | Typed A/B test statistics: SRM checks, inference, multiple-testing correction, power; an agentic layer is next | Decisions on evidence, not on a lucky p-value            | Judges lab changes, site experiments and the search bandit        |
+| [ops-gate](https://github.com/datenwissenschaften/ops-gate)                               | Root commands for agents: allowlisted verbs, rate limits, signed single-use approvals                          | Agents repair production without a root shell            | The maintainer keeps the servers healthy through it               |
+| [agentic-data-analyst](https://github.com/datenwissenschaften/agentic-data-analyst)       | Questions in plain language: Claude writes read-only SQL, a second agent reviews it, DuckDB runs it            | Self-service analytics without handing a model the data  | Becoming "Ask me anything" over the speedrun data                 |
+| [knotbase](https://github.com/datenwissenschaften/knotbase)                               | Self-hosted RAG chatbot for a website, grounded in its crawled pages                                           | A website assistant on your own server                   | The visitor chat on the site and the docs                         |
+| [spark-data-quality](https://github.com/datenwissenschaften/spark-data-quality)           | Typed data-quality checks for PySpark DataFrames, one aggregation per suite                                    | Bad rows stop at the gate, not in the dashboard          | Gates every write to the lakehouse's Delta tables                 |
 
-## Engineering focus
-
-**AI agents & LLMs:** Claude Code · Claude Agent SDK · MCP · multi-agent orchestration · LLM evaluation · OpenTelemetry · Grafana Tempo
-
-**ML & search:** PyTorch · Stable-Baselines3 · Gymnasium · reinforcement learning · search-based planning · scikit-learn · Spark ML
-
-**Data & distributed systems:** PySpark · Apache Spark · Databricks · Airflow · Flyte · SQL · DuckDB · PostgreSQL · Grafana · data quality · metadata · lineage
-
-**Software engineering:** Python · pyright · ruff · Scala · FastAPI · Vue · REST · Docker · Dokku · GitHub Actions · CI/CD · testing · reproducibility
-
-**Cloud:** Azure · AWS · GCP · Hetzner
-
-## Background
-
-I started working on applied machine learning and behavioral analytics at **TU Dresden**, where I completed my doctorate in Computer Science.
-
-Since then, I have worked across research, healthcare, digital products, and automotive. My recent work has centered on production ML and large-scale automotive analytics: distributed PySpark pipelines, semantic data abstractions and metadata indexing, ML/AI-assisted analytics, reproducible delivery, monitoring, and governance.
-
-The repositories above use public or synthetic data and are independent portfolio projects; they do not contain proprietary employer or client code or data.
+These repositories hold no client code or data.
 
 ---
 
-[Website](https://www.datenwissenschaften.com/?utm_source=github&utm_medium=profile&utm_campaign=portfolio&utm_content=profile-readme)
+Projects, articles and talks: [datenwissenschaften.com](https://www.datenwissenschaften.com/?utm_source=github&utm_medium=profile&utm_campaign=portfolio&utm_content=profile-readme)
