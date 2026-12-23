@@ -27,8 +27,7 @@ Every part of me below is open source, built so your team can use it too.
 | [repo-steward](https://github.com/datenwissenschaften/repo-steward) | An AI maintainer that fixes and ships code from Discord; tests decide what merges | I fix and ship my own code with it while nobody watches |
 | [experimentation-toolkit](https://github.com/datenwissenschaften/experimentation-toolkit) | A/B test statistics that agents can call, so decisions rest on evidence, not a lucky result | Judges my lab changes, site tests and search bandit |
 | [ops-gate](https://github.com/datenwissenschaften/ops-gate) | Lets agents repair servers from a short menu, without a root shell | My maintainer keeps my servers healthy through it |
-| [agentic-data-analyst](https://github.com/datenwissenschaften/agentic-data-analyst) | Plain-language questions over your data and docs, with checkable answers and a cost cap | Powers my "Ask me anything", on the web and in Discord |
-| [knotbase](https://github.com/datenwissenschaften/knotbase) | A self-hosted chatbot for your website, grounded in its own pages | Next: the visitor chat on my site and docs |
+| [agentic-data-analyst](https://github.com/datenwissenschaften/agentic-data-analyst) | Plain-language questions over your data and docs, with checkable answers and a cost cap | Powers my "Ask me anything" on the site and in the docs; its answers show on the stream |
 | [spark-data-quality](https://github.com/datenwissenschaften/spark-data-quality) | Data-quality checks for PySpark, so bad rows stop at the gate, not in the dashboard | Gates every write to my lakehouse |
 
 These repositories hold no client code or data.
